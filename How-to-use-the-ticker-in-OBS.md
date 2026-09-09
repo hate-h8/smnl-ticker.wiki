@@ -13,7 +13,7 @@ The steps below assume you're already familiar with OBS.
 5. On your keyboard click 'Shift + E' to open up the settings. Paste the json into the textbox under 'Transfer'. Click Load settings above. Click done.
 	- We will get the json in a future step
 6. Resize the game capture to fit the space available. Right click your game capture, go to Transform > Edit Transform. Set the following values:
-	- This is different from user to user, but you really only want to be tinkering with the size to fit your display.
+	- This is different from user to user, but you really only want to be tinkering with 'Size' for it to fit your display.
 
 Currently you cannot edit the ticker inside of OBS, you need to do it in the browser.
 
