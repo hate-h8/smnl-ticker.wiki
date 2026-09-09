@@ -6,7 +6,7 @@ The steps below assume you're already familiar with OBS.
 	- URL: https://hate-h8.github.io/smnl-ticker/smnl_ticker_sheets.html
 	- Width: 1920
 	- Height: 1080
-		- width & height should be the same as your output resolution which you can find in: Settings -> Video
+		* width & height should be the same as your output resolution which you can find in: Settings -> Video
 	- FPS: 60
 	- Custom CSS: leave blank
 4. Click on the browser source. Right click, go to Interact. This should open a full screen version of the ticker
