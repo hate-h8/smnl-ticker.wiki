@@ -3,7 +3,7 @@ The steps below assume you're already familiar with OBS.
 1. Open OBS
 2. Add a new [browser source](https://obsproject.com/kb/browser-source)
 3. Under Properties for the browser source, set the following values:
-	- URL: https://hate-h8.github.io/smnl-ticker/smnl_ticker_sheets.html
+	- URL: https://hate-h8.github.io/smnl-ticker/index.html
 	- Width: 1920
 	- Height: 1080
 		* width & height should be the same as your output resolution which you can find in: Settings -> Video
@@ -17,7 +17,7 @@ The steps below assume you're already familiar with OBS.
 
 Currently you cannot edit the ticker inside of OBS, you need to do it in the browser.
 
-1. Open https://hate-h8.github.io/smnl-ticker/smnl_ticker_sheets.htmls in a browser
+1. Open https://hate-h8.github.io/smnl-ticker/index.html in a browser
 2. On your keyboard click 'Shift + E' to open up the settings. Read the instructions and edit away. 
 3. Once you are done click 'Copy current settings', copy the text that now appears in the box below 'Transfer'
 	- This creates a json that you need to copy to OBS
