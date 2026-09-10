@@ -10,7 +10,7 @@ The steps below assume you're already familiar with OBS.
 	- FPS: 60
 	- Custom CSS: leave blank
 4. Click on the browser source. Right click, go to Interact. This should open a full screen version of the ticker
-5. On your keyboard click 'Shift + E' to open up the settings. Paste the json into the textbox under 'Transfer'. Click Load settings above. Click done.
+5. Click anywhere on the screen to open up the settings. Paste the json into the textbox under 'Transfer'. Click Load settings above. Click done.
 	- We will get the json in a future step
 6. Resize the game capture to fit the space available. Right click your game capture, go to Transform > Edit Transform.
 	- This is different from user to user, but you really only want to be tinkering with 'Size' for it to fit your display.
